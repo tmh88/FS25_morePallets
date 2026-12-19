@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="96">
+    <author>MechNoxer</author>
+    <version>1.0.0.1</version>
+    <title>
+        <en>More Pallets</en>
+        <de>Mehr Paletten</de>
+        <fr>Plus De Palettes</fr>
+        <nl>Meer Paletten</nl>
+    </title>
+
+    <description>
+<en>
+<![CDATA[Enhance your Farming Simulator 25 experience with the More Pallets mod. The base game limits the number of pallets on your map, but this mod breaks that restriction, allowing for significantly more pallets to be used simultaneously. Perfect for large-scale production setups or multiplayer sessions, More Pallets ensures your farming operation runs smoother with fewer interruptions. Whether you’re running a massive warehouse or managing complex supply chains, this mod gives you the freedom to scale your farming ambitions like never before! 
+
+**Warning:** Using too many pallets may cause performance issues, especially on lower-end systems or in multiplayer sessions. Use responsibly to ensure smooth gameplay.]]>
+</en>
+<de>
+<![CDATA[Verbessere dein Farming Simulator 25-Erlebnis mit dem More Pallets-Mod. Das Basisspiel begrenzt die Anzahl an Paletten auf der Karte, doch dieser Mod hebt diese Einschränkung auf und ermöglicht deutlich mehr Paletten gleichzeitig. Ideal für groß angelegte Produktionsanlagen oder Multiplayer-Sitzungen sorgt More Pallets für einen reibungsloseren Betrieb mit weniger Unterbrechungen. Ob du ein riesiges Lager verwaltest oder komplexe Lieferketten steuerst – mit diesem Mod kannst du deine landwirtschaftlichen Ambitionen auf ein neues Niveau bringen! 
+
+**Achtung:** Die Verwendung zu vieler Paletten kann zu Leistungsproblemen führen, insbesondere auf weniger leistungsstarken Systemen oder in Multiplayer-Sitzungen. Bitte verantwortungsvoll verwenden, um ein reibungsloses Spielerlebnis zu gewährleisten.]]>
+</de>
+<fr>
+<![CDATA[Améliorez votre expérience sur Farming Simulator 25 grâce au mod Plus de Palettes. Le jeu de base limite le nombre de palettes sur la carte, mais ce mod supprime cette restriction et permet d’en utiliser beaucoup plus simultanément. Parfait pour les grandes productions ou les sessions multijoueurs, Plus de Palettes garantit un fonctionnement plus fluide avec moins d’interruptions. Que vous gériez un immense entrepôt ou des chaînes d'approvisionnement complexes, ce mod vous offre la liberté d'élargir vos ambitions agricoles comme jamais auparavant ! 
+
+**Attention:** L'utilisation de trop de palettes peut entraîner des problèmes de performances, en particulier sur des systèmes moins puissants ou en multijoueur. Utilisez ce mod de manière responsable pour garantir une expérience fluide.]]>
+</fr>
+<nl>
+<![CDATA[Verbeter je Farming Simulator 25-ervaring met de Meer Paletten-mod. Het basisspel beperkt het aantal pallets op de kaart, maar deze mod heft die beperking op en stelt je in staat om aanzienlijk meer pallets tegelijkertijd te gebruiken. Perfect voor grootschalige productieopstellingen of multiplayer-sessies, zorgt Meer Paletten voor een soepelere werking met minder onderbrekingen. Of je nu een enorm magazijn beheert of complexe toeleveringsketens organiseert, deze mod geeft je de vrijheid om je landbouwambities naar een hoger niveau te tillen! 
+
+**Waarschuwing:** Het gebruik van te veel pallets kan prestatieproblemen veroorzaken, vooral op minder krachtige systemen of in multiplayer-sessies. Gebruik deze mod verantwoord om een soepele gameplay te garanderen.]]>
+</nl>
+    </description>
+
+    <iconFilename>icon_morePallets.dds</iconFilename>
+    <multiplayer supported="true" />
+
+    <extraSourceFiles>
+        <sourceFile filename="morePallets.lua" />
+    </extraSourceFiles>
+</modDesc>
